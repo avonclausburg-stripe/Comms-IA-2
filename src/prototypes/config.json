@@ -2,12 +2,17 @@
   "prototype1": {
     "name": "Dashboard",
     "description": "Full dashboard with sidebar, header, and control panel.",
-    "status": "active",
-    "default": true
+    "status": "archived"
   },
   "prototype2": {
     "name": "Docs",
     "description": "Prototype Stripe docs pages using Markdoc",
-    "status": "active"
+    "status": "archived"
+  },
+  "prototype3": {
+    "name": "Comms IA",
+    "description": "Communications information architecture prototype",
+    "status": "active",
+    "default": true
   }
 }
