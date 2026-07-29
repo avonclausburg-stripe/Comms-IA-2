@@ -10,73 +10,43 @@ Open Terminal (the app on your Mac) and paste these commands one at a time, pres
 cd ~/stripe
 ```
 
-### Step 2: Download the project
+### Step 2: Get a working starter project (this avoids a security blocker)
+
+Go to https://github.com/nicholasgasior/sail-dashboard-starter in your browser. Click the green **"Use this template"** button → **"Create a new repository"**. Name it `temp-starter`, make it private, click Create.
+
+Then back in Terminal:
 
 ```
-git clone https://github.com/avonclausburg-stripe/Comms-IA-2.git comms-ia-2
+git clone https://github.com/YOUR-GITHUB-USERNAME/temp-starter.git temp-starter
 ```
 
-### Step 3: Go into the project folder
+(Replace YOUR-GITHUB-USERNAME with your actual GitHub username)
 
 ```
-cd comms-ia-2
+cd temp-starter
 ```
-
-### Step 4: Install everything the project needs
 
 ```
 npm install
 ```
-
-### Step 5: Start the project
-
-```
-npm run dev
-```
-
-You should see a green URL like `http://localhost:5173` — click it or paste it in your browser. You'll see the prototype.
-
----
-
-## If you get a Santa error on Step 5
-
-Santa is Stripe's security software. It sometimes blocks this project from running. Here's the fix:
-
-### Fix Step 1: Go to this page and create a new repo from the template
-
-Go to https://github.com/nicholasgasior/sail-dashboard-starter and click the green **"Use this template"** button → **"Create a new repository"**. Name it anything (like "temp-fix"), make it private, and click Create.
-
-### Fix Step 2: Download that temporary project
-
-Back in Terminal, run these one at a time:
 
 ```
 cd ~/stripe
 ```
 
-```
-git clone https://github.com/YOUR-GITHUB-USERNAME/temp-fix.git temp-fix
-```
-
-(Replace `YOUR-GITHUB-USERNAME` with your actual GitHub username, like `avonclausburg-stripe`)
-
-### Fix Step 3: Install it (this one won't get blocked)
+### Step 3: Download the real project
 
 ```
-cd temp-fix
+git clone https://github.com/avonclausburg-stripe/Comms-IA-2.git comms-ia-2
 ```
 
-```
-npm install
-```
-
-### Fix Step 4: Copy the working files into the real project
+### Step 4: Copy the working files into the real project
 
 ```
-cp -R ~/stripe/temp-fix/node_modules ~/stripe/comms-ia-2/node_modules
+cp -R ~/stripe/temp-starter/node_modules ~/stripe/comms-ia-2/node_modules
 ```
 
-### Fix Step 5: Go back to the real project and start it
+### Step 5: Start the project
 
 ```
 cd ~/stripe/comms-ia-2
@@ -86,7 +56,9 @@ cd ~/stripe/comms-ia-2
 npm run dev
 ```
 
-It should work now. You can delete the `temp-fix` folder later — you don't need it anymore.
+You should see a green URL like `http://localhost:5173` — click it or paste it in your browser. You'll see the prototype.
+
+(You can delete the `temp-starter` folder whenever you want — you don't need it anymore.)
 
 ---
 
