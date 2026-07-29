@@ -9,7 +9,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint .",
-    "create-prototype": "node scripts/create-prototype.js"
+    "create-prototype": "node scripts/create-prototype.js",
+    "setup": "npm install --ignore-scripts && node scripts/patch-esbuild.js"
   },
   "dependencies": {
     "@markdoc/markdoc": "^0.5.5",
@@ -26,6 +27,7 @@
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^5.1.1",
     "autoprefixer": "^10.4.23",
+    "esbuild-wasm": "^0.28.1",
     "eslint": "^9.39.1",
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-react-refresh": "^0.4.24",

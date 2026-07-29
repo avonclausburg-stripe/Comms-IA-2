@@ -2,9 +2,20 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Setup (IMPORTANT)
+
+Do NOT run `npm install` directly — esbuild's native binary is blocked by endpoint security on Stripe machines. Instead:
+
+```bash
+npm run setup            # Installs deps + patches esbuild to use WASM fallback
+```
+
+This must be run before `npm run dev` or `npm run build`. If you see esbuild errors (SIGKILL, "service was stopped"), re-run `npm run setup`.
+
 ## Commands
 
 ```bash
+npm run setup            # Install dependencies (use this instead of npm install)
 npm run dev              # Start development server at localhost:5173
 npm run build            # Production build to dist/
 npm run preview          # Preview production build locally
