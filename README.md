@@ -1,70 +1,100 @@
 # Comms IA Prototype
 
-A Communication Preferences settings page prototype. Built with React 19, Vite 7, and Tailwind CSS 4.
+## Setup instructions
 
-## Setup (one time)
+Open Terminal (the app on your Mac) and paste these commands one at a time, pressing Enter after each one.
 
-### 1. Clone the repo
+### Step 1: Go to your stripe folder
 
-```bash
+```
 cd ~/stripe
+```
+
+### Step 2: Download the project
+
+```
 git clone https://github.com/avonclausburg-stripe/Comms-IA-2.git comms-ia-2
+```
+
+### Step 3: Go into the project folder
+
+```
 cd comms-ia-2
 ```
 
-### 2. Install dependencies
+### Step 4: Install everything the project needs
 
-```bash
+```
 npm install
 ```
 
-### 3. If Santa blocks you
+### Step 5: Start the project
 
-If you get a Santa error when running `npm run dev` (it blocks esbuild), do this:
-
-1. Find another Stripe prototype or sail-dashboard project on your machine that already runs (e.g. AshleyTestRepo or any repo created from the `sail-dashboard-starter` template)
-2. Copy its `node_modules` folder into this project:
-
-```bash
-cp -R ~/stripe/YOUR-WORKING-PROJECT/node_modules ~/stripe/comms-ia-2/node_modules
 ```
-
-3. Try `npm run dev` again — it should work now.
-
-### 4. Start the dev server
-
-```bash
 npm run dev
 ```
 
-Visit the URL shown in terminal (usually `http://localhost:5173`).
+You should see a green URL like `http://localhost:5173` — click it or paste it in your browser. You'll see the prototype.
 
 ---
 
-## Making content changes with Claude Code
+## If you get a Santa error on Step 5
 
-You don't need to touch any code. Here's how to update the notification labels:
+Santa is Stripe's security software. It sometimes blocks this project from running. Here's the fix:
 
-1. Open `CONTENT.md` in this repo — it has all the notification labels organized by tab and section
-2. Edit the labels however you want (add, remove, rename, reorder)
-3. Open Claude Code in this folder and paste the entire updated `CONTENT.md` file, then say: **"update the prototype to match this content"**
-4. Claude will update the code for you. Refresh your browser to see the changes.
+### Fix Step 1: Go to this page and create a new repo from the template
 
-### Example changes you can make in CONTENT.md
+Go to https://github.com/nicholasgasior/sail-dashboard-starter and click the green **"Use this template"** button → **"Create a new repository"**. Name it anything (like "temp-fix"), make it private, and click Create.
 
-- Add a new row: just add a new `- ` bullet under any section
-- Remove a row: delete the bullet line
-- Rename a row: change the text after `- `
-- Add a new section: add `### Section: Your Section Name` and bullets below it
-- Add a new tab: add `## Tab: Your Tab Name` and sections below it
+### Fix Step 2: Download that temporary project
+
+Back in Terminal, run these one at a time:
+
+```
+cd ~/stripe
+```
+
+```
+git clone https://github.com/YOUR-GITHUB-USERNAME/temp-fix.git temp-fix
+```
+
+(Replace `YOUR-GITHUB-USERNAME` with your actual GitHub username, like `avonclausburg-stripe`)
+
+### Fix Step 3: Install it (this one won't get blocked)
+
+```
+cd temp-fix
+```
+
+```
+npm install
+```
+
+### Fix Step 4: Copy the working files into the real project
+
+```
+cp -R ~/stripe/temp-fix/node_modules ~/stripe/comms-ia-2/node_modules
+```
+
+### Fix Step 5: Go back to the real project and start it
+
+```
+cd ~/stripe/comms-ia-2
+```
+
+```
+npm run dev
+```
+
+It should work now. You can delete the `temp-fix` folder later — you don't need it anymore.
 
 ---
 
-## Project structure (for Claude Code)
+## Making content changes
 
-```
-CONTENT.md                                          ← Edit this to change content
-src/prototypes/prototype3/pages/CommunicationPreferences.jsx  ← The main component
-src/prototypes/prototype3/App.jsx                   ← Routes
-src/prototypes/prototype3/SidebarNav.jsx            ← Sidebar navigation
-```
+You don't need to write any code. Here's how to change what appears in the prototype:
+
+1. Open the file called `CONTENT.md` in this project (you can open it in any text editor, or in VS Code)
+2. Edit the text — add lines, remove lines, rename things, reorder things
+3. Open Claude Code in this folder and paste the whole updated file, then type: **"update the prototype to match this content"**
+4. Claude will update everything for you. Refresh your browser to see the changes.
